@@ -1,31 +1,33 @@
-# Hi, I'm Adeel 👋
+# Hi, I'm Adeel Arshad 👋
 
-### Leading Proximate Solutions | 20+ years in web, e-commerce and digital growth
+### Founder & CEO of Proximate Solutions and Digital Perfection
 
-I lead **[Proximate Solutions](https://proximatesolutions.com)**, a full-cycle digital agency building for the web since 2004. I work with startups, enterprises and global brands, and I still write code every week.
+I've spent 20+ years building in e-commerce, web and AI. I believe technology, done right, should make a business simpler.
 
-## What we do
+- 🏢 Leading **[Proximate Solutions](https://proximatesolutions.com)** and **Digital Perfection**
+- 🤖 Founder of **[PerfectCSR](https://perfectcsr.ai)**, an AI customer-support agent for online stores
+- 🌍 Working with clients across the US, UK, UAE and wider GCC
+- 📍 Based in Dubai, UAE
+- 💬 Ask me about Shopify, AI automation and custom web/SaaS
 
-- **E-commerce:** secure, SEO-ready stores on Shopify, WooCommerce, BigCommerce, CS-Cart and custom platforms
-- **Web development:** fast, scalable websites and business applications
-- **AI and automation:** chatbots, generative AI tools and custom workflows
-- **Digital marketing:** SEO, AI search optimization, PPC, content and social
+## 🚀 What We Do
 
-## Tech I work with
+- **Shopify:** store builds, Shopify Plus, custom themes and apps, migrations
+- **AI/ML:** AI agents, chatbots and workflow automation
+- **Web and full-stack:** websites, web apps, SaaS products and portals
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat&logo=shopify&logoColor=white)
+## 🛠️ Our Tech Stack
 
-## Open source
+**Languages:** PHP, JavaScript, Python
 
-- [laravel-dpd](https://github.com/adeelarshad/laravel-dpd): DPD package for Laravel
-- [laravelshoppingcart](https://github.com/adeelarshad/laravelshoppingcart): shopping cart for Laravel
+**Front-End:** React, Vue.js, Angular
 
-## Let's connect
+**Back-End:** Laravel, Node.js
 
-📍 Dubai, UAE  
-🌐 [proximatesolutions.com](https://proximatesolutions.com)  
-💼 [LinkedIn](https://www.linkedin.com/in/theadeelarshad)  
-📧 [adeel@proximatesolutions.com](mailto:adeel@proximatesolutions.com)
+**E-Commerce & CMS:** Shopify, WooCommerce, Magento, WordPress
+
+## 🌐 Connect With Me
+
+- LinkedIn: [Adeel Arshad](https://www.linkedin.com/in/ade3larshad/)
+- Website: [proximatesolutions.com](https://proximatesolutions.com)
+- Email: [adeel@proximatesolutions.com](mailto:adeel@proximatesolutions.com)
