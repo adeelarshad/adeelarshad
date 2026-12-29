@@ -6,7 +6,7 @@ I've spent 20+ years building in e-commerce, web and AI. I believe technology, d
 
 - 🏢 Leading **[Proximate Solutions](https://proximatesolutions.com)** and **Digital Perfection**
 - 🤖 Founder of **[PerfectCSR](https://perfectcsr.ai)**, an AI customer-support agent for online stores
-- 🌍 Working with clients across the US, UK, UAE and wider GCC
+- 🌍 Working with clients across the US, UK, AUS, UAE and wider GCC
 - 📍 Based in Dubai, UAE
 - 💬 Ask me about Shopify, AI automation and custom web/SaaS
 
