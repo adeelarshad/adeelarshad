@@ -24,7 +24,7 @@ I've spent 20+ years building in e-commerce, web and AI. I believe technology, d
 
 **Back-End:** Laravel, Node.js
 
-**E-Commerce & CMS:** Shopify, WooCommerce, Magento, WordPress
+**E-Commerce & CMS:** Shopify, WooCommerce, BigCommerce, CS-Cart, WordPress
 
 ## 🌐 Connect With Me
 
